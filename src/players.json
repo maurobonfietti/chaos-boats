@@ -47,6 +47,10 @@
 		"name": "Sea Seeker",
 		"worker": "players/Daniel10106.js"
 	},
+	"Pampero": {
+		"name": "Pampero",
+		"worker": "players/maurobonfietti_Pampero.js"
+	},
 	"EdwardKenway": {
 		"name": "Edward Kenway",
 		"worker": "players/maurobonfietti_EdwardKenway.js"
