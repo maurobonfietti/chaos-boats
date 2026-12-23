@@ -54,5 +54,25 @@
 	"EdwardKenway": {
 		"name": "Edward Kenway",
 		"worker": "players/maurobonfietti_EdwardKenway.js"
+	},
+	"Centinela": {
+		"name": "Centinela",
+		"worker": "players/maurobonfietti_Centinela.js"
+	},
+	"Tiburon": {
+		"name": "Tiburón",
+		"worker": "players/maurobonfietti_Tiburon.js"
+	},
+	"Fantasma": {
+		"name": "Fantasma",
+		"worker": "players/maurobonfietti_Fantasma.js"
+	},
+	"Anaconda": {
+		"name": "Anaconda",
+		"worker": "players/maurobonfietti_Anaconda.js"
+	},
+	"Camaleon": {
+		"name": "Camaleón",
+		"worker": "players/maurobonfietti_Camaleon.js"
 	}
 }
