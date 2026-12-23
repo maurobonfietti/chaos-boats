@@ -1,15 +1,16 @@
 {
 	"Dummy": 0,
 	"MovingDummy": 0,
-	"FiringDummy": 3,
-	"JackSparrow": 78,
-	"DavyJones": 36,
-	"BlackPearl": 129,
-	"DeadlyJoe": 144,
-	"TheBlackbeard": 120,
-	"GLaDOS": 0,
-	"JiggleJohn": 105,
-	"DanHook": 168,
-	"Daniel10106": 75,
-	"EdwardKenway": 114
+	"FiringDummy": 4,
+	"JackSparrow": 93,
+	"DavyJones": 48,
+	"BlackPearl": 126,
+	"DeadlyJoe": 130,
+	"TheBlackbeard": 108,
+	"GLaDOS": 3,
+	"JiggleJohn": 126,
+	"DanHook": 153,
+	"Daniel10106": 69,
+	"Pampero": 189,
+	"EdwardKenway": 120
 }
